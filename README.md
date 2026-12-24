@@ -37,7 +37,7 @@ Add your application screenshots here.
 1. Clone this repository:
 
    ```bash
-  git clone https://github.com/govindmaurya541/Calculator.git
+git clone https://github.com/govindmaurya541/Calculator.git
    ```
 
 2. Open the project in Android Studio.
